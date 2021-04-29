@@ -26,12 +26,12 @@
       * Switches based on the combo counter variable to play the appropriate animation
       * Sets a timer for ResetCombo() to use
       * Save for the first hit, this function is either called natively for the first it or called by ResetCombo()
-  * Final Flow (Event Graph)
-    * We lock the player out of movement first and foremost
-    * If this is our first hit (ComboCounter == 0)
-      * We check if we're in a timer (Weird Edge case handling)
-        * If we are handle the edge case neatly by unticking should reset combo to fire PlayNextAnimation() approrpriately
-      * If this is normalcy, call PlayNextAnimation() like logic dictates!
-    * If this is not our first hit (ComboCounter > 0)
-      * If we are in a timer (we *need* to be), then untick ShouldResetCombo to proc PlayNextAnimation() at the end of our timer via ResetCombo
-      * If we aren't in a timer here, something has gone gravely wrong. Cry about it.
+    * Final Flow (Event Graph)
+      * We lock the player out of movement first and foremost
+      * If this is our first hit (ComboCounter == 0)
+        * We check if we're in a timer (Weird Edge case handling)
+          * If we are handle the edge case neatly by unticking should reset combo to fire PlayNextAnimation() approrpriately
+        * If this is normalcy, call PlayNextAnimation() like logic dictates!
+      * If this is not our first hit (ComboCounter > 0)
+        * If we are in a timer (we *need* to be), then untick ShouldResetCombo to proc PlayNextAnimation() at the end of our timer via ResetCombo
+        * If we aren't in a timer here, something has gone gravely wrong. Cry about it.
