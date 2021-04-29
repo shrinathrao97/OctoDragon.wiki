@@ -30,13 +30,22 @@ Output
 * Double Click
 * Compression: Compression Settings: Userinterface2D (RGBA)
 * Texture: Filter: Nearest
+* Save and Close
+&nbsp;
 
 * Right Click>Sprite Actions>Extract Sprite
 * Sprite Extract Mode: Grid
 * Divide Cell Width by amount of frames
 * Extract...
+* Select all frames
+* Right Click>Asset Actions>Bulk Edit via Property Matrix...>Sprite>Pivot Mode>Bottom Center
+* Save and close
 * Move all Frames to Octopath>Content>Sprites>Current>Frames
+&nbsp;
 
 * Select all frames
 * Right Click>Create Flipbook
 * Move Flipbook to Octopath>Content>Sprites>Current
+* Double Click
+* Default Material: MaskedLitSpriteMaterial
+* Save and Close
